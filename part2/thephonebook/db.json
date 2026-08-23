@@ -1,0 +1,30 @@
+{
+  "persons": [
+    {
+      "name": "Sensi j",
+      "number": "040-893822",
+      "id": "11Cifc6QVWA"
+    },
+    {
+      "name": "Sansiii k",
+      "number": "040-5678022",
+      "id": "LNHxoDH5yIg"
+    },
+    {
+      "name": "Andrey Arshavin",
+      "number": "040-5091867",
+      "id": "8WbuW50-AN8"
+    },
+    {
+      "name": "Laurent Koscielny",
+      "number": "060-78988888",
+      "id": "9_q5iS60LCc"
+    },
+    {
+      "name": "Inde Navrette",
+      "number": "040-5609873",
+      "id": "Crh448qdCeA"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
